@@ -1,0 +1,11 @@
+<file_info>
+    <number>0</number>
+    <max_nbytes>1000000</max_nbytes>
+    <upload_when_present/>
+</file_info>
+<result>
+    <file_ref>
+        <file_name>out_sum.txt</file_name>
+        <open_name>out_sum.txt</open_name>
+    </file_ref>
+</result>
